@@ -1,0 +1,22 @@
+# Robin v5.3.1 依赖
+# 安装方式: pip install -r requirements.txt
+
+# LLM 调用
+litellm>=1.40.0
+
+# 数据模型与验证
+pydantic>=2.0.0
+
+# HTTP 请求(PubMed, NCBI API)
+requests>=2.31.0
+
+# 排名算法(Bradley-Terry / ILSR)
+choix>=0.3.5
+
+# 标准数据处理
+numpy>=1.24.0
+scipy>=1.10.0
+
+# 可选: 用于 PDF 处理(如果 pdf_downloader.py 用到)
+# pypdf2>=3.0.0
+# pdfplumber>=0.10.0

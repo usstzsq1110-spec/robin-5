@@ -1,0 +1,78 @@
+# ─── 敏感文件（绝对不要上传）───
+*.env
+.env
+*api_key*
+*secret*
+config_local.py
+credentials.json
+
+# ─── Robin 项目运行产出（体积大,且含分析数据）───
+nrun_results/
+robin_output/
+papers/
+*.pdf
+validation_protocols/
+
+# ─── Python 标准忽略 ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ─── 虚拟环境 ───
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# ─── IDE / 编辑器 ───
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Jupyter ───
+.ipynb_checkpoints
+*.ipynb
+
+# ─── 日志 / 临时文件 ───
+*.log
+*.tmp
+*.bak
+*.cache/
+
+# ─── 测试输出 ───
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ─── 大型数据文件 ───
+*.csv
+*.tsv
+*.xlsx
+*.zip
+*.tar.gz
+data/
+datasets/
