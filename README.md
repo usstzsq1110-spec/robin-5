@@ -41,7 +41,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/YOUR-USERNAME/robin-v5.git
+git clone https://github.com/usstzsq1110-spec/robin-v5.git
 cd robin-v5
 
 # 创建虚拟环境(可选但推荐)
@@ -171,5 +171,5 @@ robin-v5/
 
 ## 📧 联系
 
-- 项目维护者:[your-email@example.com]
+- 项目维护者:[usstzsq1110@163.com]
 - 商业合作 / 学术咨询:同上
