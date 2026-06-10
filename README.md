@@ -41,8 +41,8 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/usstzsq1110-spec/robin-v5.git
-cd robin-v5
+git clone https://github.com/usstzsq1110-spec/robin-5.git
+cd robin-5
 
 # 创建虚拟环境(可选但推荐)
 python -m venv venv
